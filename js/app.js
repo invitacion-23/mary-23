@@ -6,7 +6,6 @@ const CONFIG = {
   eventTimeLabel: "9:00 p. m.",     // Ej. "8:00 p. m."
   venue: "La Martina · Bar Restaurante",
   address: "Centro Histórico, junto al Parque de los Novios, Santa Marta",
-  dressCode: "",
   notes: "",              // Indicaciones adicionales
   whatsappNumber: "573242717659", // Con código de país, sin + ni espacios. Ej: "573001234567"
   musicSrc: "assets/musica.mp3",
